@@ -1,0 +1,1643 @@
+{
+ "size": [
+  640,
+  510
+ ],
+ "walls": [
+  [
+   0,
+   0,
+   640,
+   52
+  ],
+  [
+   0,
+   0,
+   57,
+   251
+  ],
+  [
+   262,
+   0,
+   277,
+   241
+  ],
+  [
+   0,
+   241,
+   231,
+   255
+  ],
+  [
+   258,
+   241,
+   274,
+   255
+  ],
+  [
+   0,
+   241,
+   45,
+   500
+  ],
+  [
+   0,
+   363,
+   204,
+   376
+  ],
+  [
+   189,
+   251,
+   203,
+   308
+  ],
+  [
+   189,
+   337,
+   203,
+   376
+  ],
+  [
+   0,
+   364,
+   180,
+   510
+  ],
+  [
+   0,
+   458,
+   640,
+   510
+  ],
+  [
+   374,
+   363,
+   640,
+   510
+  ],
+  [
+   343,
+   363,
+   392,
+   373
+  ],
+  [
+   374,
+   340,
+   392,
+   390
+  ],
+  [
+   533,
+   0,
+   552,
+   119
+  ],
+  [
+   533,
+   146,
+   552,
+   220
+  ],
+  [
+   533,
+   206,
+   640,
+   222
+  ],
+  [
+   620,
+   0,
+   640,
+   222
+  ],
+  [
+   600,
+   206,
+   640,
+   510
+  ],
+  [
+   272,
+   50,
+   278,
+   236
+  ],
+  [
+   277,
+   0,
+   533,
+   57
+  ],
+  [
+   552,
+   0,
+   620,
+   57
+  ]
+ ],
+ "items": [
+  {
+   "id": "wardrobe",
+   "pos": [
+    20,
+    47
+   ],
+   "size": [
+    38,
+    177
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     20,
+     47,
+     58,
+     241
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "shelf_plant",
+   "pos": [
+    57,
+    36
+   ],
+   "size": [
+    24,
+    47
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     57,
+     52,
+     80,
+     82
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "nightstand_l",
+   "pos": [
+    79,
+    51
+   ],
+   "size": [
+    25,
+    49
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     79,
+     52,
+     103,
+     97
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "nightstand_r",
+   "pos": [
+    201,
+    44
+   ],
+   "size": [
+    23,
+    56
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     201,
+     52,
+     223,
+     97
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "bed",
+   "pos": [
+    101,
+    51
+   ],
+   "size": [
+    104,
+    143
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     102,
+     52,
+     202,
+     190
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "vanity",
+   "pos": [
+    224,
+    48
+   ],
+   "size": [
+    39,
+    51
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     224,
+     57,
+     262,
+     92
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "stool",
+   "pos": [
+    234,
+    88
+   ],
+   "size": [
+    20,
+    16
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "bed_tv",
+   "pos": [
+    251,
+    109
+   ],
+   "size": [
+    11,
+    74
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     251,
+     110,
+     262,
+     181
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "pouf",
+   "pos": [
+    69,
+    200
+   ],
+   "size": [
+    30,
+    31
+   ],
+   "layer": "sorted",
+   "sort": 213,
+   "solid": [
+    [
+     71,
+     210,
+     96,
+     228
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "floor_plant",
+   "pos": [
+    57,
+    211
+   ],
+   "size": [
+    12,
+    30
+   ],
+   "layer": "sorted",
+   "sort": 230,
+   "solid": [
+    [
+     56,
+     226,
+     67,
+     241
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "bath",
+   "pos": [
+    44,
+    254
+   ],
+   "size": [
+    37,
+    91
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     44,
+     251,
+     81,
+     364
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "bath_shelf",
+   "pos": [
+    44,
+    344
+   ],
+   "size": [
+    38,
+    21
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "bath_sink",
+   "pos": [
+    98,
+    258
+   ],
+   "size": [
+    35,
+    25
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     82,
+     251,
+     189,
+     270
+    ],
+    [
+     98,
+     257,
+     133,
+     281
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "toilet",
+   "pos": [
+    157,
+    272
+   ],
+   "size": [
+    22,
+    29
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     156,
+     271,
+     179,
+     299
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "bath_plants",
+   "pos": [
+    81,
+    326
+   ],
+   "size": [
+    32,
+    39
+   ],
+   "layer": "sorted",
+   "sort": 341,
+   "solid": [
+    [
+     81,
+     338,
+     112,
+     364
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "cabinet_white",
+   "pos": [
+    113,
+    337
+   ],
+   "size": [
+    36,
+    27
+   ],
+   "layer": "sorted",
+   "sort": 341,
+   "solid": [
+    [
+     112,
+     340,
+     150,
+     364
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "washer",
+   "pos": [
+    151,
+    337
+   ],
+   "size": [
+    38,
+    27
+   ],
+   "layer": "sorted",
+   "sort": 341,
+   "solid": [
+    [
+     150,
+     340,
+     189,
+     364
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "plant_a",
+   "pos": [
+    279,
+    36
+   ],
+   "size": [
+    26,
+    40
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     278,
+     60,
+     300,
+     74
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "armchair",
+   "pos": [
+    300,
+    56
+   ],
+   "size": [
+    40,
+    43
+   ],
+   "layer": "sorted",
+   "sort": 66,
+   "solid": [
+    [
+     301,
+     64,
+     338,
+     88
+    ],
+    [
+     312,
+     86,
+     328,
+     95
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "window_console",
+   "pos": [
+    341,
+    46
+   ],
+   "size": [
+    114,
+    31
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     341,
+     54,
+     454,
+     74
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "book_shelf",
+   "pos": [
+    278,
+    100
+   ],
+   "size": [
+    15,
+    79
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     276,
+     110,
+     292,
+     177
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "plant_b",
+   "pos": [
+    278,
+    176
+   ],
+   "size": [
+    28,
+    48
+   ],
+   "layer": "sorted",
+   "sort": 212,
+   "solid": [
+    [
+     278,
+     208,
+     296,
+     221
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "sofa",
+   "pos": [
+    305,
+    101
+   ],
+   "size": [
+    145,
+    110
+   ],
+   "layer": "sorted",
+   "sort": 112,
+   "solid": [
+    [
+     306,
+     111,
+     448,
+     153
+    ],
+    [
+     306,
+     150,
+     337,
+     209
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "coffee_table",
+   "pos": [
+    358,
+    162
+   ],
+   "size": [
+    62,
+    51
+   ],
+   "layer": "sorted",
+   "sort": 174,
+   "solid": [
+    [
+     364,
+     171,
+     414,
+     208
+    ],
+    [
+     359,
+     178,
+     419,
+     199
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "slim_shelf",
+   "pos": [
+    495,
+    188
+   ],
+   "size": [
+    13,
+    45
+   ],
+   "layer": "sorted",
+   "sort": 214,
+   "solid": [
+    [
+     495,
+     212,
+     507,
+     231
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "tv_console",
+   "pos": [
+    506,
+    144
+   ],
+   "size": [
+    27,
+    107
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     506,
+     146,
+     533,
+     249
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "hanging_plant",
+   "pos": [
+    280,
+    228
+   ],
+   "size": [
+    54,
+    42
+   ],
+   "layer": "over",
+   "sort": 0,
+   "solid": [],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "xmas_tree",
+   "pos": [
+    462,
+    26
+   ],
+   "size": [
+    66,
+    96
+   ],
+   "layer": "sorted",
+   "sort": 112,
+   "solid": [
+    [
+     480,
+     109,
+     510,
+     121
+    ]
+   ],
+   "soft": false,
+   "season": "winter"
+  },
+  {
+   "id": "gift_blue",
+   "pos": [
+    464,
+    110
+   ],
+   "size": [
+    18,
+    18
+   ],
+   "layer": "sorted",
+   "sort": 119,
+   "solid": [
+    [
+     465,
+     116,
+     481,
+     127
+    ]
+   ],
+   "soft": false,
+   "season": "winter"
+  },
+  {
+   "id": "gift_dots",
+   "pos": [
+    474,
+    120
+   ],
+   "size": [
+    16,
+    18
+   ],
+   "layer": "sorted",
+   "sort": 130,
+   "solid": [
+    [
+     474,
+     126,
+     488,
+     136
+    ]
+   ],
+   "soft": false,
+   "season": "winter"
+  },
+  {
+   "id": "gift_small",
+   "pos": [
+    488,
+    123
+   ],
+   "size": [
+    11,
+    12
+   ],
+   "layer": "sorted",
+   "sort": 128,
+   "solid": [
+    [
+     488,
+     125,
+     497,
+     133
+    ]
+   ],
+   "soft": false,
+   "season": "winter"
+  },
+  {
+   "id": "gift_bronze",
+   "pos": [
+    461,
+    128
+   ],
+   "size": [
+    16,
+    19
+   ],
+   "layer": "sorted",
+   "sort": 134,
+   "solid": [
+    [
+     462,
+     134,
+     474,
+     144
+    ]
+   ],
+   "soft": false,
+   "season": "winter"
+  },
+  {
+   "id": "gift_pink",
+   "pos": [
+    475,
+    137
+   ],
+   "size": [
+    18,
+    24
+   ],
+   "layer": "sorted",
+   "sort": 150,
+   "solid": [
+    [
+     475,
+     146,
+     491,
+     158
+    ]
+   ],
+   "soft": false,
+   "season": "winter"
+  },
+  {
+   "id": "gift_silver",
+   "pos": [
+    513,
+    110
+   ],
+   "size": [
+    16,
+    18
+   ],
+   "layer": "sorted",
+   "sort": 119,
+   "solid": [
+    [
+     514,
+     114,
+     528,
+     125
+    ]
+   ],
+   "soft": false,
+   "season": "winter"
+  },
+  {
+   "id": "gift_tiny",
+   "pos": [
+    498,
+    112
+   ],
+   "size": [
+    9,
+    15
+   ],
+   "layer": "sorted",
+   "sort": 128,
+   "solid": [],
+   "soft": false,
+   "season": "winter"
+  },
+  {
+   "id": "chair_tl",
+   "pos": [
+    391,
+    236
+   ],
+   "size": [
+    26,
+    14
+   ],
+   "layer": "sorted",
+   "sort": 246,
+   "solid": [],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "chair_tr",
+   "pos": [
+    424,
+    237
+   ],
+   "size": [
+    25,
+    13
+   ],
+   "layer": "sorted",
+   "sort": 246,
+   "solid": [],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "chair_bl",
+   "pos": [
+    391,
+    285
+   ],
+   "size": [
+    26,
+    19
+   ],
+   "layer": "sorted",
+   "sort": 304,
+   "solid": [
+    [
+     393,
+     286,
+     414,
+     301
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "chair_br",
+   "pos": [
+    424,
+    285
+   ],
+   "size": [
+    26,
+    19
+   ],
+   "layer": "sorted",
+   "sort": 304,
+   "solid": [
+    [
+     425,
+     286,
+     447,
+     301
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "dining_table",
+   "pos": [
+    381,
+    247
+   ],
+   "size": [
+    79,
+    43
+   ],
+   "layer": "sorted",
+   "sort": 250,
+   "solid": [
+    [
+     382,
+     246,
+     458,
+     288
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "desk",
+   "pos": [
+    517,
+    220
+   ],
+   "size": [
+    84,
+    40
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     517,
+     220,
+     602,
+     256
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "side_shelf",
+   "pos": [
+    585,
+    249
+   ],
+   "size": [
+    15,
+    51
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     586,
+     250,
+     602,
+     300
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "office_chair",
+   "pos": [
+    549,
+    250
+   ],
+   "size": [
+    32,
+    45
+   ],
+   "layer": "sorted",
+   "sort": 284,
+   "solid": [
+    [
+     554,
+     268,
+     576,
+     288
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "kitchen",
+   "pos": [
+    391,
+    338
+   ],
+   "size": [
+    177,
+    52
+   ],
+   "layer": "sorted",
+   "sort": 346,
+   "solid": [
+    [
+     374,
+     345,
+     602,
+     389
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "coffee_nook",
+   "pos": [
+    374,
+    339
+   ],
+   "size": [
+    19,
+    20
+   ],
+   "layer": "sorted",
+   "sort": 346,
+   "solid": [],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "fridge",
+   "pos": [
+    557,
+    297
+   ],
+   "size": [
+    44,
+    68
+   ],
+   "layer": "sorted",
+   "sort": 299,
+   "solid": [
+    [
+     557,
+     298,
+     602,
+     389
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "cat_bed_pink",
+   "pos": [
+    247,
+    279
+   ],
+   "size": [
+    37,
+    36
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     250,
+     285,
+     280,
+     311
+    ]
+   ],
+   "soft": true,
+   "season": ""
+  },
+  {
+   "id": "cat_bed_blue",
+   "pos": [
+    287,
+    279
+   ],
+   "size": [
+    39,
+    38
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     291,
+     285,
+     321,
+     312
+    ]
+   ],
+   "soft": true,
+   "season": ""
+  },
+  {
+   "id": "bowls_pink",
+   "pos": [
+    248,
+    316
+   ],
+   "size": [
+    36,
+    18
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     249,
+     318,
+     281,
+     332
+    ]
+   ],
+   "soft": true,
+   "season": ""
+  },
+  {
+   "id": "bowls_blue",
+   "pos": [
+    284,
+    316
+   ],
+   "size": [
+    26,
+    18
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     285,
+     318,
+     308,
+     332
+    ]
+   ],
+   "soft": true,
+   "season": ""
+  },
+  {
+   "id": "cat_tree",
+   "pos": [
+    316,
+    250
+   ],
+   "size": [
+    36,
+    83
+   ],
+   "layer": "sorted",
+   "sort": 318,
+   "solid": [
+    [
+     320,
+     312,
+     349,
+     331
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "hall_shelf",
+   "pos": [
+    204,
+    252
+   ],
+   "size": [
+    21,
+    28
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     203,
+     254,
+     222,
+     277
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "hall_plant",
+   "pos": [
+    203,
+    338
+   ],
+   "size": [
+    14,
+    38
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     203,
+     350,
+     215,
+     374
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "hall_partition",
+   "pos": [
+    250,
+    355
+   ],
+   "size": [
+    48,
+    27
+   ],
+   "layer": "sorted",
+   "sort": 362,
+   "solid": [
+    [
+     251,
+     361,
+     297,
+     374
+    ],
+    [
+     264,
+     372,
+     282,
+     380
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "hall_bench",
+   "pos": [
+    180,
+    376
+   ],
+   "size": [
+    31,
+    83
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     178,
+     374,
+     211,
+     460
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "hall_dresser",
+   "pos": [
+    262,
+    377
+   ],
+   "size": [
+    53,
+    57
+   ],
+   "layer": "sorted",
+   "sort": 398,
+   "solid": [
+    [
+     263,
+     396,
+     313,
+     430
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "hall_big_plant",
+   "pos": [
+    318,
+    430
+   ],
+   "size": [
+    26,
+    29
+   ],
+   "layer": "sorted",
+   "sort": 446,
+   "solid": [
+    [
+     322,
+     443,
+     342,
+     457
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "hall_wardrobe",
+   "pos": [
+    343,
+    373
+   ],
+   "size": [
+    32,
+    86
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     343,
+     372,
+     376,
+     460
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "bal_plant_a",
+   "pos": [
+    596,
+    56
+   ],
+   "size": [
+    25,
+    15
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     600,
+     56,
+     622,
+     70
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "bal_chair",
+   "pos": [
+    578,
+    62
+   ],
+   "size": [
+    36,
+    40
+   ],
+   "layer": "sorted",
+   "sort": 84,
+   "solid": [
+    [
+     581,
+     80,
+     613,
+     98
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "bal_plant_b",
+   "pos": [
+    594,
+    95
+   ],
+   "size": [
+    26,
+    32
+   ],
+   "layer": "sorted",
+   "sort": 118,
+   "solid": [
+    [
+     599,
+     113,
+     617,
+     125
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "bal_table",
+   "pos": [
+    566,
+    103
+   ],
+   "size": [
+    30,
+    30
+   ],
+   "layer": "sorted",
+   "sort": 112,
+   "solid": [
+    [
+     568,
+     111,
+     594,
+     129
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "bal_window",
+   "pos": [
+    553,
+    176
+   ],
+   "size": [
+    39,
+    27
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     551,
+     178,
+     592,
+     208
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "bal_plant_c",
+   "pos": [
+    594,
+    170
+   ],
+   "size": [
+    27,
+    37
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [
+    [
+     594,
+     188,
+     622,
+     208
+    ]
+   ],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "door_bedroom",
+   "pos": [
+    233,
+    217
+   ],
+   "size": [
+    24,
+    34
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "door_bathroom",
+   "pos": [
+    178,
+    307
+   ],
+   "size": [
+    27,
+    32
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [],
+   "soft": false,
+   "season": ""
+  },
+  {
+   "id": "door_balcony",
+   "pos": [
+    536,
+    97
+   ],
+   "size": [
+    21,
+    77
+   ],
+   "layer": "flat",
+   "sort": 0,
+   "solid": [],
+   "soft": false,
+   "season": ""
+  }
+ ]
+}

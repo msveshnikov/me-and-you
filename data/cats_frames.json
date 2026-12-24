@@ -1,0 +1,25 @@
+{
+ "size": [
+  32,
+  24
+ ],
+ "cols": 6,
+ "frames": [
+  "walk_right_0",
+  "walk_left_0",
+  "walk_right_1",
+  "walk_left_1",
+  "walk_right_2",
+  "walk_left_2",
+  "walk_down_0",
+  "walk_up_0",
+  "walk_down_1",
+  "walk_up_1",
+  "walk_down_2",
+  "walk_up_2",
+  "sit",
+  "sit_blink",
+  "lie",
+  "sleep"
+ ]
+}

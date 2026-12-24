@@ -1,0 +1,101 @@
+{
+ "liza": {
+  "size": [
+   45,
+   54
+  ],
+  "cols": 8,
+  "frames": [
+   "idle_down",
+   "walk_down_0",
+   "walk_down_1",
+   "walk_down_2",
+   "walk_down_3",
+   "idle_left",
+   "walk_left_0",
+   "walk_left_1",
+   "walk_left_2",
+   "walk_left_3",
+   "idle_right",
+   "walk_right_0",
+   "walk_right_1",
+   "walk_right_2",
+   "walk_right_3",
+   "idle_up",
+   "walk_up_0",
+   "walk_up_1",
+   "walk_up_2",
+   "walk_up_3",
+   "blink_down",
+   "blink_left",
+   "blink_right",
+   "sit_down",
+   "sit_up",
+   "sit_blink",
+   "sit_left",
+   "sit_right",
+   "sleep",
+   "rest"
+  ]
+ },
+ "stepa": {
+  "size": [
+   45,
+   54
+  ],
+  "cols": 8,
+  "frames": [
+   "idle_down",
+   "walk_down_0",
+   "walk_down_1",
+   "walk_down_2",
+   "walk_down_3",
+   "idle_left",
+   "walk_left_0",
+   "walk_left_1",
+   "walk_left_2",
+   "walk_left_3",
+   "idle_right",
+   "walk_right_0",
+   "walk_right_1",
+   "walk_right_2",
+   "walk_right_3",
+   "idle_up",
+   "walk_up_0",
+   "walk_up_1",
+   "walk_up_2",
+   "walk_up_3",
+   "blink_down",
+   "blink_left",
+   "blink_right",
+   "sit_down",
+   "sit_up",
+   "sit_blink",
+   "sit_left",
+   "sit_right",
+   "sleep",
+   "rest"
+  ]
+ },
+ "pairs": {
+  "size": [
+   87,
+   66
+  ],
+  "cols": 6,
+  "frames": [
+   "hug_0",
+   "kiss_0",
+   "back_s_0",
+   "back_l_0",
+   "pat_s_0",
+   "pat_l_0",
+   "hug_1",
+   "kiss_1",
+   "back_s_1",
+   "back_l_1",
+   "pat_s_1",
+   "pat_l_1"
+  ]
+ }
+}
