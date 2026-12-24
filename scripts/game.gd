@@ -88,9 +88,9 @@ func _begin_new() -> void:
 	control.locked = false
 	Clock.running = true
 	SaveGame.store()
-	hud.toast("Доброе утро! WASD или стрелки — встать и пойти", 5.0)
+	hud.toast("Доброе утро! Джойстик слева — встать и пойти" if Look.touch() else "Доброе утро! WASD или стрелки — встать и пойти", 5.0)
 	await _wait(5.5)
-	hud.toast("E — действие рядом, Tab — переключиться между Лизой и Стёпой", 6.0)
+	hud.toast("Кнопка E — действие рядом, портреты — смена персонажа" if Look.touch() else "E — действие рядом, Tab — переключиться между Лизой и Стёпой", 6.0)
 	_greet_holiday()
 
 

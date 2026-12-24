@@ -20,8 +20,18 @@ func _ready() -> void:
 		sfx = clampf(c.get_value("audio", "sfx", sfx), 0.0, 1.0)
 		fullscreen = c.get_value("window", "fullscreen", false)
 	apply()
-	if fullscreen and not OS.has_feature("web"):
+	if fullscreen and not OS.has_feature("web") and not OS.has_feature("mobile"):
 		_apply_window()
+
+
+## The Back button of Android does what Esc does
+func _notification(what: int) -> void:
+	if what == NOTIFICATION_WM_GO_BACK_REQUEST:
+		for down in [true, false]:
+			var e := InputEventAction.new()
+			e.action = "pause"
+			e.pressed = down
+			Input.parse_input_event(e)
 
 
 func set_music(v: float) -> void:

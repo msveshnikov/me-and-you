@@ -56,6 +56,15 @@ func _buttons() -> void:
 	first.grab_focus.call_deferred()
 
 
+func _unhandled_input(event: InputEvent) -> void:
+	if event.is_action_pressed("pause"):
+		if _ask:
+			_ask = false
+			_buttons()
+		elif OS.has_feature("mobile"):
+			get_tree().quit()
+
+
 func _new_game() -> void:
 	SaveGame.prepare_new()
 	_go()

@@ -43,6 +43,10 @@ func click(under: Node, text: String) -> void:
 	await sec(0.3)
 
 
+func _bytes(path: String, data: PackedByteArray) -> void:
+	var f := FileAccess.open(path, FileAccess.WRITE); f.store_buffer(data); f.close()
+
+
 func window() -> Node:
 	for n in game.find_children("*", "", true, false):
 		if n is Control and n.has_method("build") and n.has_signal("closed") and not n.is_queued_for_deletion(): return n
@@ -121,6 +125,12 @@ func _run() -> void:
 	# windows
 	await key(KEY_ESCAPE)
 	check(paused and kind() == "pause_window.gd", "Esc - пауза")
+	await click(window(), "Сохранить")
+	check(buttons(window()).has("Сохранено"), "сохранение подтверждается")
+	root.propagate_notification(1007); await sec(0.3)      # Back button of Android
+	check(not paused and window() == null, "«Назад» закрывает паузу")
+	root.propagate_notification(1007); await sec(0.3)
+	check(kind() == "pause_window.gd", "«Назад» ставит паузу")
 	await key(KEY_ESCAPE)
 	check(not paused and window() == null, "Esc закрывает паузу")
 	await key(KEY_C)
@@ -140,9 +150,9 @@ func _run() -> void:
 	var files := PackedStringArray()
 	for i in 5:
 		var im := Image.create(400 + i * 50, 300, false, Image.FORMAT_RGB8); im.fill(Color.from_hsv(i / 5.0, 0.4, 0.9))
-		files.append(dir.path_join("p%d.%s" % [i, "jpg" if i % 2 else "png"]))
-		if i % 2: im.save_jpg(files[-1])
-		else: im.save_png(files[-1])
+		files.append(dir.path_join("p%d" % i))
+		if i % 2: _bytes(files[-1], im.save_jpg_to_buffer())      # no extensions, as Android gives them
+		else: _bytes(files[-1], im.save_png_to_buffer())
 	await key(KEY_F)
 	check(kind() == "album_window.gd", "F - альбом")
 	album.add_files(files); await sec(0.3)

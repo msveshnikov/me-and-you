@@ -2,9 +2,9 @@
 
 Уютный пиксельный симулятор повседневной жизни: Лиза и Стёпа, их квартира, две кошки, времена года за окном и альбом для настоящих фотографий.
 
-**Играть в браузере: https://maxims.top/meandyou/** · [Windows .exe](https://maxims.top/meandyou/MeAndYou.exe)
+**Играть в браузере: https://maxims.top/meandyou/** · [Android .apk](https://maxims.top/meandyou/MeAndYou.apk) · [Windows .exe](https://maxims.top/meandyou/MeAndYou.exe)
 
-*A cozy pixel life sim about two people, their flat and two cats. Godot 4.8, Web and Windows, Russian interface.*
+*A cozy pixel life sim about two people, their flat and two cats. Godot 4.8, Web, Android and Windows, Russian interface.*
 
 ![ME AND YOU](docs/screenshots/cover.jpg)
 
@@ -23,7 +23,7 @@
 | F / C | фотоальбом / календарь |
 | Esc | пауза, закрыть окно |
 
-На телефоне появляются джойстик и кнопка E.
+На телефоне: джойстик слева (потяните дальше, чтобы бежать), кнопка E справа, смена персонажа касанием портрета, «Назад» — пауза и закрытие окон. Нужен Android 7 или новее, 64-битный; разрешений игра не просит.
 
 ## Что внутри
 
@@ -59,6 +59,8 @@
 godot --headless --fixed-fps 30 -s tests/logic_test.gd    # жизнь квартиры, все действия, три дня подряд
 godot --headless --fixed-fps 30 -s tests/input_test.gd    # игра через нажатия клавиш, все окна
 ```
+
+Сборка всех версий: `tools/build.sh`.
 
 Тесты пишут в ту же папку сохранений `MeAndYou`, что и игра.
 

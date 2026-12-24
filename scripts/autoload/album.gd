@@ -46,7 +46,7 @@ func texture(path: String) -> Texture2D:
 func add_files(files: PackedStringArray) -> void:
 	var ok := 0
 	for f in files:
-		if f.get_extension().to_lower() in TYPES and _import(FileAccess.get_file_as_bytes(f)):
+		if _import(FileAccess.get_file_as_bytes(f)):      # told by the contents: Android gives content:// links without an extension
 			ok += 1
 	_done(ok, files.size())
 
@@ -148,7 +148,7 @@ func pick(fallback_parent: Node) -> void:
 	if OS.has_feature("web"):
 		_pick_web()
 		return
-	var filters := PackedStringArray(["*.jpg,*.jpeg,*.png,*.webp;Фотографии"])
+	var filters := PackedStringArray(["*.jpg,*.jpeg,*.png,*.webp;Фотографии;image/jpeg,image/png,image/webp"])
 	if DisplayServer.has_feature(DisplayServer.FEATURE_NATIVE_DIALOG_FILE):
 		DisplayServer.file_dialog_show("Добавить фотографии", OS.get_system_dir(OS.SYSTEM_DIR_PICTURES), "", false,
 			DisplayServer.FILE_DIALOG_MODE_OPEN_FILES, filters,

@@ -55,7 +55,7 @@ func _physics_process(_delta: float) -> void:
 		if who.activity != null:
 			acts.release(who)
 			return
-	who.drive(v, Input.is_action_pressed("run"))
+	who.drive(v, Input.is_action_pressed("run") or hud.joy_run)
 
 
 func _process(_delta: float) -> void:

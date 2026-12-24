@@ -10,6 +10,10 @@ static var _theme: Theme
 static var _font: FontVariation
 
 
+static func touch() -> bool:
+	return DisplayServer.is_touchscreen_available()
+
+
 static func font() -> Font:
 	if _font == null:
 		_font = FontVariation.new()
@@ -97,7 +101,7 @@ static func icon_button(icon: String, hint: String, action: Callable) -> Button:
 	b.icon = load("res://assets/ui/%s.png" % icon)
 	b.tooltip_text = hint
 	b.icon_alignment = HORIZONTAL_ALIGNMENT_CENTER
-	b.custom_minimum_size = Vector2(62, 58)
+	b.custom_minimum_size = Vector2(84, 78) if touch() else Vector2(62, 58)
 	b.focus_mode = Control.FOCUS_NONE
 	return b
 

@@ -85,7 +85,7 @@ func _refresh() -> void:
 		for c in _pages[p].get_children():
 			c.queue_free()
 		if Album.photos.is_empty():
-			var l := Look.label("Здесь будут ваши\nнастоящие фотографии" if p == 0 else "Нажмите «Добавить фото»\nили перетащите файлы\nпрямо в окно игры", 24, Look.SOFT)
+			var l := Look.label("Здесь будут ваши\nнастоящие фотографии" if p == 0 else ("Нажмите «Добавить фото»" if Look.touch() else "Нажмите «Добавить фото»\nили перетащите файлы\nпрямо в окно игры"), 24, Look.SOFT)
 			l.horizontal_alignment = HORIZONTAL_ALIGNMENT_CENTER
 			_pages[p].add_child(l)
 			continue

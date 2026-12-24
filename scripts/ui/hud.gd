@@ -10,6 +10,7 @@ signal act_pressed
 
 var people: Array[Person] = []
 var joy := Vector2.ZERO            # touch joystick
+var joy_run := false               # the finger is pulled far away from it
 
 var _root := Control.new()
 var _time: Label
@@ -59,7 +60,8 @@ func _ready() -> void:
 
 	var right := VBoxContainer.new()     # album and other buttons on the right edge
 	right.set_anchors_and_offsets_preset(Control.PRESET_TOP_RIGHT)
-	right.offset_left = -76; right.offset_top = 14
+	right.grow_horizontal = Control.GROW_DIRECTION_BEGIN
+	right.offset_left = -10; right.offset_right = -10; right.offset_top = 14
 	_root.add_child(right)
 	right.add_child(Look.icon_button("icon_album", "Фотоальбом (F)", func() -> void: open_album.emit()))
 	right.add_child(Look.icon_button("icon_calendar", "Календарь (C)", func() -> void: open_calendar.emit()))
@@ -96,8 +98,25 @@ func _ready() -> void:
 	_toasts.mouse_filter = Control.MOUSE_FILTER_IGNORE
 	_root.add_child(_toasts)
 	_root.add_child(menu)
-	if DisplayServer.is_touchscreen_available():
+	if Look.touch():
 		_make_touch()
+	_fit_cutout()
+	get_viewport().size_changed.connect(_fit_cutout)
+
+
+## Keeps the interface out of the camera cutout and rounded corners of a phone
+func _fit_cutout() -> void:
+	if not OS.has_feature("mobile"):
+		return
+	var full := Vector2(DisplayServer.window_get_size())
+	var safe := DisplayServer.get_display_safe_area()
+	if full.x < 1.0 or safe.size.x < 1:
+		return
+	var k := get_viewport().get_visible_rect().size.x / full.x
+	var left := maxf(0.0, safe.position.x) * k
+	var right := maxf(0.0, full.x - safe.end.x) * k
+	_root.offset_left = left; _root.offset_right = -right
+	_fade.offset_left = -left; _fade.offset_right = right
 
 
 func setup(persons: Array[Person]) -> void:
@@ -110,7 +129,7 @@ func setup(persons: Array[Person]) -> void:
 	for p in people:
 		var b := Look.button("", func() -> void: switch_to.emit(p))
 		b.focus_mode = Control.FOCUS_NONE
-		b.custom_minimum_size = Vector2(290, 58)
+		b.custom_minimum_size = Vector2(390, 64) if Look.touch() else Vector2(290, 58)
 		b.tooltip_text = "Управлять: %s (Tab)" % p.title
 		row.add_child(b)
 		var face := TextureRect.new()
@@ -126,9 +145,9 @@ func setup(persons: Array[Person]) -> void:
 		var n := Look.label(p.title, 24)
 		n.position = Vector2(70, 1)
 		b.add_child(n)
-		var s := Look.label("", 16, Look.SOFT)
+		var s := Look.label("", 24 if Look.touch() else 16, Look.SOFT)
 		s.position = Vector2(70, 30)
-		s.size = Vector2(212, 22)
+		s.size = Vector2(312, 30) if Look.touch() else Vector2(212, 22)
 		s.clip_text = true
 		b.add_child(s)
 		_cards[p] = [b, s]
@@ -214,6 +233,7 @@ func _make_touch() -> void:
 	act.set_anchors_and_offsets_preset(Control.PRESET_BOTTOM_RIGHT)
 	act.offset_left = -150; act.offset_top = -140; act.offset_right = -30; act.offset_bottom = -40
 	act.focus_mode = Control.FOCUS_NONE
+	act.add_theme_font_size_override("font_size", 48)
 	_root.add_child(act)
 
 
@@ -234,4 +254,5 @@ func _input(event: InputEvent) -> void:
 
 func _set_joy(d: Vector2) -> void:
 	joy = d.limit_length(60.0) / 60.0
+	joy_run = d.length() > 105.0
 	_joy_knob.position = d.limit_length(48.0)

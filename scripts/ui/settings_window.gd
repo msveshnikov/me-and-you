@@ -7,7 +7,7 @@ func build() -> void:
 	var v := Look.window(self, "Настройки", 560, close)
 	_slider(v, "Музыка", Settings.music, Settings.set_music, false)
 	_slider(v, "Звуковые эффекты", Settings.sfx, Settings.set_sfx, true)
-	if not OS.has_feature("web"):
+	if not OS.has_feature("web") and not OS.has_feature("mobile"):
 		var b := Look.button("", func() -> void: pass)
 		var refresh := func() -> void: b.text = "Полный экран: " + ("да" if Settings.fullscreen else "нет")
 		refresh.call()

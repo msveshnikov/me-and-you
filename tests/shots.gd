@@ -49,6 +49,7 @@ func _run() -> void:
 		change_scene_to_file("res://scenes/main_menu.tscn")
 		await sec(1.0)
 		await shot("menu")
+	if "touch" in only: Input.emulate_touch_from_mouse = true
 	saves.prepare_new()
 	clock.month = 12; clock.day = 24; clock.year = 2026
 	weather.kind = 3
@@ -98,6 +99,10 @@ func _run() -> void:
 		game.control.interact(); await sec(0.5); await shot("ui_menu"); game.hud.menu.close()
 		for w: Array in [["ui_calendar", load("res://scripts/ui/calendar_window.gd")], ["ui_album", load("res://scripts/ui/album_window.gd")], ["ui_pause", load("res://scripts/ui/pause_window.gd")], ["ui_settings", load("res://scripts/ui/settings_window.gd")]]:
 			var o: Node = w[1].new(); game.show_window(o); await sec(0.4); await shot(w[0]); o.close(); await process_frame; await process_frame
+	if "touch" in only:      # the phone interface
+		clock.minutes = 14 * 60; game._zoom = 1; game.hud._set_joy(Vector2(40, -10)); game.control.set_physics_process(false)
+		stand(0, Vector2(430, 215)); put(1, "sofa", "tv2", 1); await sec(1.0); await shot("touch")
+		var a: Node = load("res://scripts/ui/calendar_window.gd").new(); game.show_window(a); await sec(0.4); await shot("touch_calendar"); a.close(); await sec(0.2)
 	if "cover" in only:
 		clock.month = 12; clock.day = 24; clock.minutes = 20 * 60; weather.kind = 3; game._zoom = 1; game.flat.refresh_season(true)
 		game.hud.visible = false
